@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thin Crust Pizza</title>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC&family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <nav class="headLinks">
+    <a href="#head" >Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+
+  <section id="head">
+    <div class="midHeader">
+      <p>THIN <br> CRUST PIZZA</p>
+      <a href="#menu" class="openMenu">LET ME SEE THE MENU</a>
+    </div>
+    <div class="lastHead">
+      <p>OPEN FROM 10AM TO 12PM</p>
+    </div>
+  </section>
+
+  
+  <section id="menu">
+    <h1>THE MENU</h1>
+    <div class="categories">
+      <a href="#" class="category-btn active" data-category="pizza">PIZZA</a>
+      <a href="#" class="category-btn" data-category="salad">SALAD</a>
+      <a href="#" class="category-btn" data-category="starter">STARTER</a>
+    </div>
+
+    <div class="food">
+     
+      <div id="pizza" class="menu-category">
+        <h1>Margherita <span class="price">$12.50</span></h1>
+        <p>Fresh tomatoes, fresh mozzarella, fresh basil</p>
+        <hr>
+
+        <h1>Formaggio <span class="price">$15.50</span></h1>
+        <p>Four cheeses (mozzarella, parmesan, pecorino, jarlsberg)</p>
+        <hr>
+
+        <h1>Chicken <span class="price">$17.00</span></h1>
+        <p>Fresh tomatoes, mozzarella, chicken, onions</p>
+        <hr>
+
+        <h1>Pineapple'o'clock <span class="price">$16.50</span></h1>
+        <p>Fresh tomatoes, mozzarella, pineapple, bacon, basil</p>
+        <hr>
+
+        <h1>Meat Town <b class="descHot">HOT!</b> <span class="price">$20.00</span></h1>
+        <p>Pepperoni, hot sausage, beef, chicken</p>
+        <hr>
+
+        <h1>Parma <b class="descNew">NEW</b> <span class="price">$21.50</span></h1>
+        <p>Tomatoes, mozzarella, parma, bacon, arugula</p>
+      </div>
+
+      
+      <div id="salad" class="menu-category hidden">
+        <h1>Lasagna <b class="descNew">POPULAR</b> <span class="price">$13.50</span></h1>
+        <p>Special sauce, mozzarella, parmesan, beef</p>
+        <hr>
+
+        <h1>Ravioli <span class="price">$14.50</span></h1>
+        <p>Ravioli filled with cheese</p>
+        <hr>
+
+        <h1>Spaghetti Classica <span class="price">$11.00</span></h1>
+        <p>Tomatoes, onions, ground beef</p>
+        <hr>
+
+        <h1>Seafood Pasta <span class="price">$25.50</span></h1>
+        <p>Salmon, shrimp, lobster, garlic</p>
+      </div>
+
+    
+      <div id="starter" class="menu-category hidden">
+        <h1>Today's Soup <b class="descNew">SEASONAL</b> <span class="price">$5.50</span></h1>
+        <p>Ask the waiter</p>
+        <hr>
+
+        <h1>Bruschetta <span class="price">$8.50</span></h1>
+        <p>Bread with pesto, tomatoes, onion, garlic</p>
+        <hr>
+
+        <h1>Garlic Bread <span class="price">$9.50</span></h1>
+        <p>Grilled ciabatta, garlic butter, onions</p>
+        <hr>
+
+        <h1>Tomozzarella <span class="price">$10.50</span></h1>
+        <p>Tomatoes and mozzarella</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="about">
+    <h1>ABOUT</h1>
+    <p>The Pizza Restaurant was founded by Mr. Italiano in lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <p><b>Chef:</b> Mr. Italiano himself</p>
+    <div class="chef"><img src="chef.jpg" alt="chef"></div>
+    <p>We are proud of our interiors.</p>
+    <div class="rest"><img src="onepage_restaurant.jpg" alt="restaurant interior"></div>
+
+    <h2>OPENING HOURS</h2>
+    <table>
+      <tr><td>Mon & Tue CLOSED</td><td>Friday 10:00 - 12:00</td></tr>
+      <tr><td>Wednesday 10:00 - 24:00</td><td>Saturday 10:00 - 23:00</td></tr>
+      <tr><td>Thursday 10:00 - 24:00</td><td>Sunday Closed</td></tr>
+    </table>
+  </section>
+
+  
+  <div class="map"><img src="map.jpg" alt="map"></div>
+
+  <section id="contact">
+    <h1>CONTACT</h1>
+    <p>Find us at some address at some place or call us at <b>05050515-122330</b></p>
+    <p><span class="fyi">FYI!</span> We offer catering for any event, large or small.</p>
+
+    <h2>Reserve a table</h2>
+    <form>
+      <input type="text" placeholder="Name" name="Name" required>
+      <input type="number" placeholder="How Many People" name="people" required>
+      <input type="datetime-local" name="date" value="2025-09-27T20:00" required>
+      <input type="text" placeholder="Message / Special requirements" name="msg">
+      <button type="submit">SEND MESSAGE</button>
+    </form>
+  </section>
+
+ 
+  <footer id="footer">
+    <p>Powered By <a href="https://www.w3schools.com/w3css/default.asp">w3.css</a></p>
+  </footer>
+
+  <script src="js.js"></script>
+</body>
+</html>

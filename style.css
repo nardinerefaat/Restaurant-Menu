@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Amatic SC", sans-serif;
+  background: white;
+  color: black;
+  line-height: 1.6;
+}
+
+h1, h2 {
+  font-weight: 700;
+  text-align: center;
+}
+
+.headLinks {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  padding: 15px 0;
+  z-index: 1000;
+}
+.headLinks a {
+  color: white;
+  margin: 0 20px;
+  font-size: 30px;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-weight: bolder;
+}
+.headLinks a.active, .headLinks a:hover {
+  color: #f8c146;
+}
+
+#head {
+  background: url("pizza.jpg") center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+#head .midHeader p {
+  font-size: 80px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+#head .midHeader .openMenu {
+  display: inline-block;
+  margin-top: 20px;
+  background: #f8c146;
+  color: black;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-size: 30px;
+  font-weight: bolder;
+  text-decoration: none;
+}
+#head .midHeader .openMenu:hover {
+  background: white;
+  color: black;
+}
+#head .lastHead {
+  position: absolute;
+  bottom: 30px;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+#menu {
+  background: black;
+  color: white;
+  padding: 80px 20px;
+}
+#menu h1 {
+  font-size: 60px;
+  margin-bottom: 40px;
+  color: #f8c146;
+}
+#menu .categories {
+  text-align: center;
+  margin-bottom: 30px;
+}
+#menu .categories .category-btn {
+  margin: 0 15px;
+  font-size: 30px;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+  font-weight: bolder;
+}
+#menu .categories .category-btn.active, #menu .categories .category-btn:hover {
+  background: #f8c146;
+  color: #000;
+  font-weight: bolder;
+}
+#menu .food {
+  background: white;
+  color: black;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+#menu .food h1 {
+  font-size: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+#menu .food h1 .price {
+  background: #607d8b;
+  color: #f8c146;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 30px !important;
+}
+#menu .food h1 .descHot {
+  background: red;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+#menu .food h1 .descNew {
+  background: gray;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+#menu .food p {
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+#menu .food hr {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  margin: 15px 0;
+}
+#menu .hidden {
+  display: none;
+}
+
+#about {
+  background: #a15f5f;
+  color: white;
+  padding: 50px 20px;
+}
+#about h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+#about p {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+#about .chef img {
+  width: 150px;
+  border-radius: 50%;
+  float: right;
+  margin-left: 20px;
+}
+#about .rest img {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+#about table td {
+  padding: 10px 40px;
+  font-size: 30px;
+}
+
+.map img {
+  width: 100%;
+  display: block;
+}
+
+#contact {
+  background: #607d8b;
+  color: white;
+  padding: 80px 20px;
+}
+#contact h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+#contact h2 {
+  font-size: 28px;
+  margin: 20px 0;
+}
+#contact p {
+  font-size: 30px;
+}
+#contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+#contact form input, #contact form button {
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+}
+#contact form button {
+  background: #a15f5f;
+  color: black;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#contact form button:hover {
+  background: rgb(129.1338582677, 75.8661417323, 75.8661417323);
+}
+#contact .fyi {
+  background: #000;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+#footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 40px;
+  font-size: 40px;
+}
+#footer a {
+  color: #a15f5f;
+  text-decoration: underline;
+}/*# sourceMappingURL=style.css.map */
